@@ -3,8 +3,9 @@ permalink: /
 title: About Me
 author_profile: true
 ---
-<p>I am a Research Assistant Professor in the <a href="https://cse.hkust.edu.hk/">Department of Computer Science and Engineering</a> at the Hong Kong University of Science and Technology (HKUST), where I work closely with <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>. My research focuses on medical image analysis, particularly how AI can help clinicians diagnose cancer and track disease progression.</p>
+<p>I am a Research Assistant Professor in the <a href="https://cse.hkust.edu.hk/">Department of Computer Science and Engineering</a> at the Hong Kong University of Science and Technology (HKUST), where I work closely with <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>.</p>
 <p>Before joining HKUST, I was a postdoctoral fellow with <a href="https://med.stanford.edu/profiles/ruijiang-li">Prof. Ruijiang Li</a> at Stanford University and <a href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/">Prof. Pheng-Ann Heng</a> at The Chinese University of Hong Kong (CUHK). I received my PhD in Computer Science and Engineering from CUHK in 2020 under the supervision of <a href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/">Prof. Pheng-Ann Heng</a> and <a href="https://ttwong12.github.io/">Prof. Tien-Tsin Wong</a>.</p>
+<p id="research">My research focuses on medical foundation models, semi-supervised learning and weakly supervised learning, with applications in precision oncology, ophthalmology and computational pathology. I use longitudinal data to predict disease progression. My broader interests include complex networks and social computing.</p>
 <details><summary>Education and postdoctoral training</summary>
 <ul>
 <li>2023–2025 and 2020–2021 · Postdoctoral Fellow, CUHK</li>
@@ -13,12 +14,6 @@ author_profile: true
 <li>2016 · MSc in Computer Science and Technology, Sichuan University, supervised by <a href="https://www.machineilab.org/users/zhangyi/">Prof. Yi Zhang</a></li>
 <li>2013 · BEng in Software Engineering, Southwest University</li>
 </ul></details>
-<h2 id="research">Research Interests</h2>
-<ul class="interests">
-{% for area in site.data.interests %}
-<li><strong><a href="#publications" data-area="{{ area.key }}" aria-label="View publications on {{ area.name | escape }}">{{ area.name | escape }}</a></strong> {{ area.description | escape }}</li>
-{% endfor %}
-</ul>
 <h2 id="publications">Publications</h2>
 <p class="pubnote"><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> &nbsp;·&nbsp; <a href="https://researchportal.hkust.edu.hk/en/persons/xi-wang/">HKUST Research Portal</a><br><sup>*</sup> Co-first author &nbsp; · &nbsp; <sup>†</sup> Corresponding author</p>
 <div id="topics" hidden>
@@ -68,13 +63,6 @@ function show(){
 el('selected').onclick=()=>{full=false;show()};
 el('all').onclick=()=>{full=true;show()};
 topic.onchange=show;
-document.querySelectorAll('a[data-area]').forEach(link=>{
-  link.addEventListener('click',event=>{
-    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-    topic.value=link.dataset.area;
-    show();
-  });
-});
 document.querySelectorAll('.byline').forEach(line=>{
   const names=line.textContent.split(', ');
   if(names.length<=9 || names[names.length-1].includes('et al'))return;
