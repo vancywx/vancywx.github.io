@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | {% if page.section == 'home' %}HKUST{% else %}Xi Wang{% endif %}</title>
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="stylesheet" href="/assets/css/xi.css">
+<script defer src="/assets/js/xi.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="/">Xi Wang</a>
+<nav aria-label="Main" id="nav">
+{% for item in site.data.navigation.main %}
+<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+{% endfor %}
+</nav>
+<button id="mode" aria-label="Toggle dark mode" aria-pressed="false"></button>
+<button id="menu" aria-controls="nav" aria-label="Navigation" aria-expanded="false"></button>
+</div></header>
+<div class="wrap">
+{% include xi-profile.html %}
+<main tabindex="-1"><section class="view" id="{{ page.section }}">
+{{ content }}
+</section></main>
+</div>
+<footer>© 2026 Xi Wang. Last updated December 2026.</footer>
+</body>
+</html>

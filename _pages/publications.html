@@ -1,0 +1,19 @@
+---
+layout: xi
+section: publications
+permalink: /publications/
+title: "Publications"
+---
+{% assign years = site.data.papers | map: 'year' | uniq | sort | reverse %}
+<h1>Publications</h1>
+<p>For my latest publications, please visit <a href="https://scholar.google.com/citations?user=wWFM9CgAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a>.</p><div class="legend"><sup>*</sup> Co-first author   ·   <sup>†</sup> Corresponding author</div>
+<div class="filters"><label>Research topic<select id="topic"><option value="">All Research Topics</option><option value="Models">Foundation Models</option><option value="Supervision">Semi- and Weakly Supervised Learning</option><option value="Cancer">Precision Oncology</option><option value="Vision">Ophthalmology</option><option value="Pathology">Computational Pathology</option><option value="Longitudinal">Longitudinal Learning</option><option value="Networks">Complex Networks &amp; Social Computing</option></select></label>
+<label>Year<select id="year"><option value="">All Years</option>{% for y in years %}<option>{{ y }}</option>{% endfor %}</select></label><button hidden="" id="clear">Reset</button></div><p hidden="" id="empty">No papers match these filters. Try another topic or year.</p>
+{% for y in years %}
+<section data-year="{{ y }}">
+<h2>{{ y }}</h2>
+{% for p in site.data.papers %}
+  {% if p.year == y %}{% include xi-paper.html %}{% endif %}
+{% endfor %}
+</section>
+{% endfor %}

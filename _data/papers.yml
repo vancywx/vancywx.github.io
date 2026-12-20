@@ -1,775 +1,594 @@
-- id: J9
-  kind: J
-  topics: Models Cancer
-  title: A versatile foundation model for AI-enabled mammogram interpretation
-  authors: Fuxiang Huang, Jiayi Zhu, Yunfang Yu, Yu Xie, Yuan Guo, Qingcong Kong, Mingxiang Wu, Xinrui Jiang, Shu Yang, Jiabo Ma, Ziyi Liu, Zhe Xu, Zhixuan Chen, Yujie Tan, Zifan He, Luhui Mao, Yequan Bie, Junlin Hou, Lei Zhang, Xi Wang†, Qiong Luo†, Zhenhui Li†, Herui Yao†, Hao Chen†
-  journal: Nature Biomedical Engineering
-  year: 2026
-  url: https://doi.org/10.1038/s41551-026-01799-0
-  code: ''
-  featured: Models Cancer
-- id: J8
-  kind: J
-  topics: Models
-  title: Large-scale multi-sequence pretraining for generalizable MRI analysis in versatile clinical applications
-  authors: Zelin Qiu*, Xi Wang*, Zhuoyao Xie*, Juan Zhou, Yu Wang, Lingjie Yang, Xinrui Jiang, Juyoung Bae, Moo Hyun Son, Qiang Ye, Dexuan Chen, Rui Zhang, Tao Li, Neeraj Ramesh Mahboobani, Varut Vardhanabhuti, Xiaohui Duan, Yinghua Zhao, Hao Chen
-  journal: Nature Biomedical Engineering
-  year: 2026
-  url: https://doi.org/10.1038/s41551-026-01740-5
-  code: https://github.com/zqiuak/MARS
-  featured: Models
-- id: J7
-  kind: J
-  topics: Models Pathology
-  title: A deployment-friendly foundational framework for efficient computational pathology
-  authors: Yu Cai, Cheng Jin, Zhengyu Zhang, Jiabo Ma, Fengtao Zhou, Yingxue Xu, Zhengrui Guo, Yihui Wang, Ling Liang, Yonghao Tan, Pingcheng Dong, Du Cai, On Ki Tang, Chenglong Zhao, Zhijian Cen, Ying Tan, Xi Wang, Can Yang, Yali Xu, Jing Cui, Zhenhui Li, Ronald Cheong Kin Chan, Yueping Liu, Feng Gao, Xiuming Zhang, Li Liang, Hao Chen, and Kwang-Ting Cheng
-  journal: Nature Biomedical Engineering
-  year: 2026 (accepted)
-  url: https://fenggaolab.org/publication/article-journal/2026/20261202_nature_biomedical_engineering_yu_cai/
-  code: ''
-  featured: Models Pathology
-- id: J36
-  kind: J
-  topics: Models Pathology
-  title: Segment Anything in Pathology Images with Natural Language
-  authors: Zhixuan Chen, Junlin Hou, Liqi Lin, Yihui Wang, Yequan Bie, Xi Wang, Yanning Zhou, Danyi Li, Hongxuan Tan, Li Liang, Ronald Cheong Kin Chan, Hao Chen
-  journal: Nature Computational Science
-  year: 2026
-  url: https://doi.org/10.1038/s43588-026-01042-5
-  code: https://github.com/zhi-xuan-chen/PathSegmentor
-  featured: Models Pathology
-- id: J25
-  kind: J
-  topics: Networks
-  title: Cost-effective vital nodes identification for network dismantling based on coarse-grained belief propagation
-  authors: Yang Liu, Yueze Li, Peican Zhu, Dongming Fan, Lianwei Wu, Sensen Guo†, and Xi Wang†
-  journal: IEEE Transactions on Information Forensics & Security
-  year: '2026'
-  url: https://doi.org/10.1109/TIFS.2026.3709127
-  code: ''
-  featured: Networks
-- id: J43
-  kind: J
-  topics: Vision
-  title: 'An AI-based OCT system to detect diabetic macular edema: a prospective validation and noninferiority randomized clinical trial'
-  authors: Shuyi Zhang, Anran Ran, Jiaying Zhou, Anni Ling, Kaiser Sham, Yu Zhang, Ziqi Tang, Truong X. Nguyen, Dawei Yang, Naiman Lam, Hunter K. L. Yuen, Victor T. T. Chan, Mary Ho, Julia Y. Y. Chan, Thomas C. H. Lam, Charlene C. L. Yim, Claire W. Y. Chow, Stephanie S. L. Cheung, Matthew C. W. Lam, Anthony C. H. Lai, Cherie Y. K. Wong, Amy H. Y. Yu, Vivian W. K. Hui, Andrew C. Y. Mak, Sophia Ling Li, Noel C. Y. Chan, Wilson W. K. Yip, Alvin L. Young, Risa Ozaki, Kit-Man Loo, Andrea O. Y. Luk, Juliana C. N. Chan, Pangfai Chan, Matthew M. H. Luk, Loretta K. P. Lai, Daniel H. T. Wong, Jasmine Shiu, Xi Wang, Pheng-Ann Heng, Haotian Lin, Sobha Sivaprasad, Tien Yin Wong, Kenneth K. W. Li, Carmen K. M. Chan, Chi Pui Pang, Clement C. Tham, Timothy Y. Y. Lai, Simon K. H. Szeto, and Carol Y. Cheung
-  journal: JAMA
-  year: '2026'
-  url: https://doi.org/10.1001/jama.2026.7025
-  code: ''
-  featured: Vision
-- id: J17
-  kind: J
-  topics: Cancer Pathology
-  title: 'Development and validation of an artificial intelligence system for triple-negative breast cancer identification and prognosis prediction: a multicentre retrospective study'
-  authors: Xiu-Ming Zhang*, Hua-Jun Zhou*, Qing Chen*, Xi Wang*, Yu-Juan Fu*, Cheng Jin, Feng-Tao Zhou, Jing-Ping Wang, Qiu-Yu Cai, Ji-Li Wang, Bo Luo, Mao-Tong Hu, Cai-Yun Yao, Xia Yang, Ya-Li Xu, Jing Zhang, Hao Chen
-  journal: eClinicalMedicine
-  year: 2025
-  url: https://doi.org/10.1016/j.eclinm.2025.103557
-  code: ''
-  featured: Cancer Pathology
-- id: J16
-  kind: J
-  topics: Models Cancer
-  title: Generalist medical foundation model improves prostate cancer segmentation from multimodal MRI images
-  authors: Yuhan Zhang, Xiao Ma, Mingchao Li, Kun Huang, Jie Zhu, Miao Wang, Xi Wang†, Menglin Wu†, Pheng-Ann Heng†
-  journal: npj Digital Medicine
-  year: 2025
-  url: https://doi.org/10.1038/s41746-025-01756-2
-  code: ''
-  featured: Models Cancer
-- id: J19
-  kind: J
-  topics: Supervision
-  title: Effective semi-supervised medical image segmentation with probabilistic representations and prototype learning
-  authors: Yuchen Yuan, Xi Wang†, Xikai Yang, Pheng-Ann Heng
-  journal: IEEE Transactions on Medical Imaging
-  year: 2025
-  url: https://doi.org/10.1109/TMI.2024.3484166
-  code: https://github.com/IsYuchenYuan/PPC
-  featured: Supervision
-- id: J24
-  kind: J
-  topics: Longitudinal
-  title: Temporal-multimodal consistency alignment for Alzheimer’s cognitive assessment prediction
-  authors: Xikai Yang, Xilin Dang, Jinyue Cai, Xi Wang†, and Pheng-Ann Heng
-  journal: Medical Physics
-  year: '2025'
-  url: https://doi.org/10.1002/mp.17767
-  code: ''
-  featured: Longitudinal
-- id: J20
-  kind: J
-  topics: Vision Longitudinal
-  title: Multi-scale spatio-temporal transformer-based imbalanced longitudinal learning for glaucoma forecasting from irregular time series images
-  authors: Xikai Yang*, Jian Wu*, Xi Wang†, Yuchen Yuan, Jinpeng Li, Guangyong Chen, Ning Li Wang†, and Pheng-Ann Heng
-  journal: IEEE Journal of Biomedical and Health Informatics
-  year: 2025
-  url: https://doi.org/10.1109/JBHI.2024.3523298
-  code: ''
-  featured: Vision Longitudinal
-- id: J29
-  kind: J
-  topics: Networks
-  title: Fast outbreak sense and effective source inference via minimum observer set
-  authors: Yang Liu*, Xi Wang*, Xiaoqi Wang, and Zhen Wang
-  journal: IEEE/ACM Transactions on Networking
-  year: '2024'
-  url: https://doi.org/10.1109/TNET.2024.3382546
-  code: ''
-  featured: Networks
-- id: J30
-  kind: J
-  topics: Networks
-  title: Efficient continuous network dismantling
-  authors: Yang Liu, Xiaoqi Chen, Xi Wang†, Zhen Su†, and Zhen Wang†
-  journal: 'IEEE Transactions on Systems, Man and Cybernetics: Systems'
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Efficient%20continuous%20network%20dismantling%22
-  code: ''
-  featured: Networks
-  topic_only: true
-- id: J28
-  kind: J
-  topics: Networks
-  title: Individual-centralized seeding strategy for influence maximization in information-limited networks
-  authors: Yang Liu, Xiaoqi Wang, Xi Wang†, Li Yan, Sinuo Zhao, Zhen Wang†
-  journal: Journal of the Royal Society Interface
-  year: 2024
-  url: https://doi.org/10.1098/rsif.2023.0625
-  code: ''
-  featured: Networks
-  topic_only: true
-- id: J23
-  kind: J
-  topics: Vision
-  title: 'Developing a privacy-preserving deep learning model for glaucoma detection: a multi-centre study with federated learning'
-  authors: An-Ran Ran*, Xi Wang*, Pheng-Ann Heng, Clement C. Tham, Carol Y. Cheung et al.
-  journal: British Journal of Ophthalmology
-  year: 2024
-  url: https://scholar.google.com/scholar?q=%22Developing%20a%20privacy-preserving%20deep%20learning%20model%20for%20glaucoma%20detection%3A%20a%20multi-centre%20study%20with%20federated%20learning%22
-  code: ''
-  featured: Vision
-- id: J32
-  kind: J
-  topics: Networks
-  title: Diffusion containment in complex networks through collective influence of connections
-  authors: Yang Liu, Guangbo Liang, Xi Wang†, Zhuoyu Wang, Peican Zhu, and Zhen Wang†
-  journal: IEEE Transactions on Information Forensics & Security
-  year: '2023'
-  url: https://scholar.google.com/scholar?q=%22Diffusion%20containment%20in%20complex%20networks%20through%20collective%20influence%20of%20connections%22
-  code: ''
-  featured: Networks
-  topic_only: true
-- id: J21
-  kind: J
-  topics: Cancer
-  title: 'Deep learning-assisted diagnosis of breast lesions on US images: a multivendor, multicenter study'
-  authors: Huiling Xiang*, Xi Wang*, Min Xu, Yuhua Zhang, Shue Zeng, Chunyan Li, Lixian Liu, Tingting Deng, Guoxue Tang, Cuiju Yan, Jinjing Ou, Qingguang Lin, Jiehua He, Peng Sun, Anhua Li, Hao Chen, Pheng-Ann Heng, Xi Lin
-  journal: 'Radiology: Artificial Intelligence'
-  year: 2023
-  url: https://doi.org/10.1148/ryai.220185
-  code: ''
-  featured: Cancer
-- id: J15
-  kind: J
-  topics: Supervision Cancer
-  title: Cancer immunotherapy response prediction from multi-modal clinical and image data using semi-supervised deep learning
-  authors: Xi Wang*, Yuming Jiang*, Hao Chen, Taojun Zhang, Zhen Han, Chuanli Chen, Qingyu Yuan, Wenjun Xiong, Wei Wang, Guoxin Li, Pheng-Ann Heng, Ruijiang Li
-  journal: Radiotherapy and Oncology
-  year: 2023
-  url: https://doi.org/10.1016/j.radonc.2023.109793
-  code: ''
-  featured: Cancer
-- id: J22
-  kind: J
-  topics: Supervision Cancer Pathology
-  title: Single-cell heterogeneity-aware transformer-guided multiple instance learning for cancer aneuploidy prediction from whole slide histopathology images
-  authors: Feiyang Yu*, Xi Wang*, Rasoul Sali, and Ruijiang Li
-  journal: IEEE Journal of Biomedical and Health Informatics
-  year: '2023'
-  url: https://doi.org/10.1109/JBHI.2023.3262454
-  code: ''
-  featured: Cancer Pathology
-- id: J41
-  kind: J
-  topics: Cancer
-  title: Development and validation of an interpretable model integrating multimodal information for improving ovarian cancer diagnosis
-  authors: Huiling Xiang, Yongjie Xiao, Fang Li, Chunyan Li, Lixian Liu, Tingting Deng, Cuiju Yan, Fengtao Zhou, Xi Wang, Jinjing Ou, Qingguang Lin, Ruixia Hong, Lishu Huang, Luyang Luo, Huangjing Lin, Xi Lin, Hao Chen
-  journal: Nature Communications
-  year: 2024
-  url: https://doi.org/10.1038/s41467-024-46700-2
-  code: https://github.com/Xiao-OMG/OvcaFinder
-  featured: Cancer
-- id: J10
-  kind: J
-  topics: Supervision Vision
-  title: Deep semi-supervised multiple instance learning with self-correction for DME classification from OCT images
-  authors: Xi Wang, Fangyao Tang, Hao Chen, Carol Y. Cheung, and Pheng-Ann Heng
-  journal: Medical Image Analysis
-  year: 2023
-  url: https://doi.org/10.1016/j.media.2022.102673
-  code: ''
-  featured: Supervision Vision
-- id: J11
-  kind: J
-  topics: Supervision
-  title: Deep virtual adversarial self-training with consistency regularization for semi-supervised medical image classification
-  authors: Xi Wang, Hao Chen, Huiling Xiang, Huangjing Lin, Xi Lin, and Pheng-Ann Heng
-  journal: Medical Image Analysis
-  year: 2021
-  url: https://doi.org/10.1016/j.media.2021.102010
-  code: ''
-  featured: Supervision
-- id: J12
-  kind: J
-  topics: Supervision Vision
-  title: Towards multi-center glaucoma OCT image screening with semi-supervised joint structure and function multi-task learning
-  authors: Xi Wang, Hao Chen, An-Ran Ran, Luyang Luo, Poemen P. Chan, Clement C. Tham, Robert T. Chang, Suria S. Mannil, Carol Y. Cheung, and Pheng-Ann Heng
-  journal: Medical Image Analysis
-  year: '2021'
-  url: https://scholar.google.com/scholar?q=%22Towards%20multi-center%20glaucoma%20OCT%20image%20screening%20with%20semi-supervised%20joint%20structure%20and%20function%20multi-task%20learning%22
-  code: ''
-  featured: Supervision Vision
-- id: J13
-  kind: J
-  topics: Supervision Cancer Pathology
-  title: Weakly supervised deep learning for whole slide lung cancer image analysis
-  authors: Xi Wang, Hao Chen, Caixia Gan, Huangjing Lin, Qi Dou, Efstratios Tsougenis, Qitao Huang, Muyan Cai, and Pheng-Ann Heng
-  journal: IEEE Transactions on Cybernetics
-  year: '2020'
-  url: https://doi.org/10.1109/TCYB.2019.2935141
-  code: ''
-  featured: Supervision Pathology
-- id: J18
-  kind: J
-  topics: ''
-  title: 'PAL: boosting skin lesion segmentation via probabilistic attribute learning'
-  authors: Yuchen Yuan, Xi Wang†, Jinpeng Li†, Guangyong Chen, Pheng-Ann Heng
-  journal: IEEE Transactions on Medical Imaging
-  year: 2025
-  url: https://doi.org/10.1109/TMI.2025.3588167
-  code: ''
-  featured: ''
 - id: J1
-  kind: J
+  year: '2027'
   topics: Networks
   title: A SIQOR dynamical model for rumor propagation in online social networks with coupled banning and debunking
   authors: Bo Gao, Shiyi Gao, Xi Wang, Linying Xiang, Yilin Yuan, and Yang Liu
   journal: Applied Mathematical Modelling
-  year: '2027'
   url: https://doi.org/10.1016/j.apm.2026.117270
-  code: ''
-  featured: ''
-- id: J2
-  kind: J
-  topics: Pathology
-  title: 'DeepPlaque: a scalable multimodal platform for Aβ pathology and cell analysis in Alzheimer’s disease'
-  authors: Hiu Yi Wong, Cheng Jin, Sze Long Yuen, Xin Yang, Sunveer Singh Gill, Jiahui Xu, Kuo Pin Eric Lai, Wing-Yu Fu, Weina Gao, Xi Wang, Jiani Wang, Han Cao, Ge Lv, Kin Ying Mok, Ruijun Tian, Amy K. Y. Fu, Hao Chen, and Nancy Y. Ip
-  journal: EMBO Molecular Medicine
+- id: J9
   year: '2026'
-  url: https://doi.org/10.1038/s44321-026-00488-4
-  code: ''
-  featured: ''
-- id: J3
-  kind: J
-  topics: ''
-  title: Multi-scale adaptive smoothing and neural memory attention for opportunistic bone mineral density estimation from routine CT volumes
-  authors: Yuyan Zhang, Yang Jiang, Xi Wang, Yi Zhang, Yi Yang, and Lei Xu
-  journal: Applied Soft Computing
+  topics: Models Cancer
+  title: A versatile foundation model for AI-enabled mammogram interpretation
+  authors: Fuxiang Huang, Jiayi Zhu, Yunfang Yu, Yu Xie, Yuan Guo, Qingcong Kong, Mingxiang Wu, Xinrui Jiang, Shu Yang, Jiabo Ma, Ziyi Liu, Zhe Xu, Zhixuan Chen, Yujie Tan, Zifan He, Luhui Mao, Yequan Bie, Junlin Hou, Lei Zhang, Xi Wang†, Qiong Luo†, Zhenhui Li†, Herui Yao†, Hao Chen†
+  journal: Nature Biomedical Engineering
+  url: https://doi.org/10.1038/s41551-026-01799-0
+  short_authors: Fuxiang Huang, Jiayi Zhu, …, Xi Wang†, …, Hao Chen†
+  resources:
+    Code: https://github.com/fuxianghuang1/VersaMammo
+- id: J8
   year: '2026'
-  url: https://doi.org/10.1016/j.asoc.2026.116007
-  code: ''
-  featured: ''
-- id: J4
-  kind: J
-  topics: ''
-  title: Tooth segmentation in mixed dentition CBCT via a three-stage class-prior and morphology-aware framework
-  authors: Jiaxi Zhang, Xiang Li, Yupeng Hu, Wei Tang, Xi Wang, and Jixiang Guo
-  journal: Neurocomputing
+  topics: Models
+  title: Large-scale multi-sequence pretraining for generalizable MRI analysis in versatile clinical applications
+  authors: Zelin Qiu*, Xi Wang*, Zhuoyao Xie*, Juan Zhou, Yu Wang, Lingjie Yang, Xinrui Jiang, Juyoung Bae, Moo Hyun Son, Qiang Ye, Dexuan Chen, Rui Zhang, Tao Li, Neeraj Ramesh Mahboobani, Varut Vardhanabhuti, Xiaohui Duan, Yinghua Zhao, Hao Chen
+  journal: Nature Biomedical Engineering
+  url: https://doi.org/10.1038/s41551-026-01740-5
+  short_authors: Zelin Qiu*, Xi Wang*, Zhuoyao Xie*, …, Hao Chen
+  resources:
+    Code: https://github.com/zqiuak/MARS
+    Model: https://drive.google.com/file/d/1__lWJfBaCSQqkyPvxpQqK-MWH_d__bWz/view?usp=sharing
+- id: J25
   year: '2026'
-  url: https://doi.org/10.1016/j.neucom.2026.134513
-  code: ''
-  featured: ''
-- id: J5
-  kind: J
-  topics: ''
-  title: 'MAF-UNet3+: a multi-scale attention frequency network for mandibular defect inpainting and reconstruction on 3D CT images'
-  authors: Siyu Yang, Yiling Gong, Fangfang Yu, Wei Tang, Xi Wang, and Jixiang Guo
-  journal: Information Fusion
-  year: '2026'
-  url: https://doi.org/10.1016/j.inffus.2026.104349
-  code: ''
-  featured: ''
-- id: J6
-  kind: J
-  topics: ''
-  title: Test-time generative augmentation for medical image segmentation
-  authors: Xiao Ma, Yuhui Tao, Zetian Zhang, Yuhan Zhang, Xi Wang, Sheng Zhang, Zexuan Ji, Yizhe Zhang, Qiang Chen, and Guang Yang
-  journal: Medical Image Analysis
-  year: '2026'
-  url: https://doi.org/10.1016/j.media.2025.103902
-  code: ''
-  featured: ''
+  topics: Networks
+  title: Cost-effective vital nodes identification for network dismantling based on coarse-grained belief propagation
+  authors: Yang Liu, Yueze Li, Peican Zhu, Dongming Fan, Lianwei Wu, Sensen Guo†, and Xi Wang†
+  journal: IEEE Transactions on Information Forensics and Security
+  url: https://doi.org/10.1109/TIFS.2026.3709127
 - id: J26
-  kind: J
+  year: '2026'
   topics: ''
   title: Generative diffusion contrastive network for multi-view clustering
   authors: Jian Zhu*, Xin Zou*, Xi Wang*, Lei Liu, Chang Tang, and Li-Rong Dai
   journal: IEEE Signal Processing Letters
+  url: https://doi.org/10.1109/LSP.2026.3668750
+- id: J7
   year: '2026'
-  url: https://scholar.google.com/scholar?q=%22Generative%20diffusion%20contrastive%20network%20for%20multi-view%20clustering%22
-  code: ''
-  featured: ''
+  topics: Models Pathology
+  title: A deployment-friendly foundational framework for efficient computational pathology
+  authors: Yu Cai, Cheng Jin, Zhengyu Zhang, Jiabo Ma, Fengtao Zhou, Yingxue Xu, Zhengrui Guo, Yihui Wang, Ling Liang, Yonghao Tan, Pingcheng Dong, Du Cai, On Ki Tang, Chenglong Zhao, Zhijian Cen, Ying Tan, Xi Wang, Can Yang, Yali Xu, Jing Cui, Zhenhui Li, Ronald Cheong Kin Chan, Yueping Liu, Feng Gao, Xiuming Zhang, Li Liang, Hao Chen, and Kwang-Ting Cheng
+  journal: Nature Biomedical Engineering
+  url: https://fenggaolab.org/publication/article-journal/2026/20261202_nature_biomedical_engineering_yu_cai/
+  short_authors: Yu Cai, Cheng Jin, …, Xi Wang, …, Kwang-Ting Cheng
+  accepted: true
+  label: Announcement
+- id: J36
+  year: '2026'
+  topics: Models Pathology
+  title: Segment anything in pathology images with natural language
+  authors: Zhixuan Chen, Junlin Hou, Liqi Lin, Yihui Wang, Yequan Bie, Xi Wang, Yanning Zhou, Danyi Li, Hongxuan Tan, Li Liang, Ronald Cheong Kin Chan, Hao Chen
+  journal: Nature Computational Science
+  url: https://doi.org/10.1038/s43588-026-01042-5
+  short_authors: Zhixuan Chen, Junlin Hou, …, Xi Wang, …, Hao Chen
+  resources:
+    Code: https://github.com/zhi-xuan-chen/PathSegmentor
+    Project: https://cse.hkust.edu.hk/News/PathSegmentor2026/
+- id: J43
+  year: '2026'
+  topics: Vision
+  title: 'An AI-based OCT system to detect diabetic macular edema: a prospective validation and noninferiority randomized clinical trial'
+  authors: Shuyi Zhang, Anran Ran, Jiaying Zhou, Anni Ling, Kaiser Sham, Yu Zhang, Ziqi Tang, Truong X. Nguyen, Dawei Yang, Naiman Lam, Hunter K. L. Yuen, Victor T. T. Chan, Mary Ho, Julia Y. Y. Chan, Thomas C. H. Lam, Charlene C. L. Yim, Claire W. Y. Chow, Stephanie S. L. Cheung, Matthew C. W. Lam, Anthony C. H. Lai, Cherie Y. K. Wong, Amy H. Y. Yu, Vivian W. K. Hui, Andrew C. Y. Mak, Sophia Ling Li, Noel C. Y. Chan, Wilson W. K. Yip, Alvin L. Young, Risa Ozaki, Kit-Man Loo, Andrea O. Y. Luk, Juliana C. N. Chan, Pangfai Chan, Matthew M. H. Luk, Loretta K. P. Lai, Daniel H. T. Wong, Jasmine Shiu, Xi Wang, Pheng-Ann Heng, Haotian Lin, Sobha Sivaprasad, Tien Yin Wong, Kenneth K. W. Li, Carmen K. M. Chan, Chi Pui Pang, Clement C. Tham, Timothy Y. Y. Lai, Simon K. H. Szeto, and Carol Y. Cheung
+  journal: JAMA
+  url: https://doi.org/10.1001/jama.2026.7025
+  short_authors: Shuyi Zhang, Anran Ran, …, Xi Wang, …, Carol Y. Cheung
+- id: J2
+  year: '2026'
+  topics: Pathology
+  title: 'DeepPlaque: a scalable multimodal platform for Aβ pathology and cell analysis in Alzheimer’s disease'
+  authors: Hiu Yi Wong, Cheng Jin, Sze Long Yuen, Xin Yang, Sunveer Singh Gill, Jiahui Xu, Kuo Pin Eric Lai, Wing-Yu Fu, Weina Gao, Xi Wang, Jiani Wang, Han Cao, Ge Lv, Kin Ying Mok, Ruijun Tian, Amy K. Y. Fu, Hao Chen, and Nancy Y. Ip
+  journal: EMBO Molecular Medicine
+  url: https://doi.org/10.1038/s44321-026-00488-4
+  short_authors: Hiu Yi Wong, Cheng Jin, …, Xi Wang, …, Nancy Y. Ip
+  badge: Cover Article
+- id: J3
+  year: '2026'
+  topics: ''
+  title: Multi-scale adaptive smoothing and neural memory attention for opportunistic bone mineral density estimation from routine CT volumes
+  authors: Yuyan Zhang, Yang Jiang, Xi Wang, Yi Zhang, Yi Yang, and Lei Xu
+  journal: Applied Soft Computing
+  url: https://doi.org/10.1016/j.asoc.2026.116007
+- id: J4
+  year: '2026'
+  topics: ''
+  title: Tooth segmentation in mixed dentition CBCT via a three-stage class-prior and morphology-aware framework
+  authors: Jiaxi Zhang, Xiang Li, Yupeng Hu, Wei Tang, Xi Wang, and Jixiang Guo
+  journal: Neurocomputing
+  url: https://doi.org/10.1016/j.neucom.2026.134513
+- id: J5
+  year: '2026'
+  topics: ''
+  title: 'MAF-UNet3+: a multi-scale attention frequency network for mandibular defect inpainting and reconstruction on 3D CT images'
+  authors: Siyu Yang, Yiling Gong, Fangfang Yu, Wei Tang, Xi Wang, and Jixiang Guo
+  journal: Information Fusion
+  url: https://doi.org/10.1016/j.inffus.2026.104349
+- id: J6
+  year: '2026'
+  topics: ''
+  title: Test-time generative augmentation for medical image segmentation
+  authors: Xiao Ma, Yuhui Tao, Zetian Zhang, Yuhan Zhang, Xi Wang, Sheng Zhang, Zexuan Ji, Yizhe Zhang, Qiang Chen, and Guang Yang
+  journal: Medical Image Analysis
+  url: https://doi.org/10.1016/j.media.2025.103902
 - id: J35
-  kind: J
+  year: '2026'
   topics: Models
   title: An explainable biomedical foundation model via large-scale concept-enhanced vision-language pre-training
   authors: Yuxiang Nie, Sunan He, Yequan Bie, Yihui Wang, Zhixuan Chen, Shu Yang, Zhiyuan Cai, Hongmei Wang, Xi Wang, Luyang Luo, Mingxiang Wu, Xian Wu, Ronald Cheong Kin Chan, Yuk Ming Lau, Yefeng Zheng, Pranav Rajpurkar, and Hao Chen
   journal: Nature Biomedical Engineering
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22An%20explainable%20biomedical%20foundation%20model%20via%20large-scale%20concept-enhanced%20vision-language%20pre-training%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1038/s41551-026-01764-x
+  short_authors: Yuxiang Nie, Sunan He, …, Xi Wang, …, Hao Chen
 - id: J37
-  kind: J
+  year: '2026'
   topics: Models
-  title: Large-scale Self-supervised Video Foundation Model for Intelligent Surgery
+  title: Large-scale self-supervised video foundation model for intelligent surgery
   authors: Shu Yang, Fengtao Zhou, Leon Mayer, Fuxiang Huang, Yiliang Chen, Yihui Wang, Sunan He, Yuxiang Nie, Xi Wang, Yueming Jin, Huihui Sun, Shuchang Xu, Alex Qinyang Liu, Zheng Li, Jing Qin, Jeremy YuenChun Teoh, Lena Maier-Hein, Hao Chen
   journal: npj Digital Medicine
-  year: 2026
   url: https://doi.org/10.1038/s41746-026-02403-0
-  code: https://github.com/isyangshu/SurgVISTA
-  featured: ''
+  short_authors: Shu Yang, Fengtao Zhou, …, Xi Wang, …, Hao Chen
+  resources:
+    Code: https://github.com/isyangshu/SurgVISTA
 - id: J40
-  kind: J
+  year: '2026'
   topics: ''
   title: 'The next paradigm in medical AI: a survey of agentic AI in biomedicine'
   authors: Ali Abdollahi, Mohammad Amin Rezaei, Xi Wang, Sunan He, Seyed Moein Ayyoubzadeh, Yuxiang Nie, and Hao Chen
   journal: IEEE Reviews in Biomedical Engineering
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22The%20next%20paradigm%20in%20medical%20AI%3A%20a%20survey%20of%20agentic%20AI%20in%20biomedicine%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1109/RBME.2026.3704162
 - id: J54
-  kind: J
+  year: '2026'
   topics: ''
   title: Improved point cloud representation via a learnable sort–mix–attend mechanism
   authors: Yuyan Zhang, Xi Wang, Zhang Yi, and Lei Xu
   journal: Sensors
-  year: '2026'
   url: https://doi.org/10.3390/s26061888
-  code: ''
-  featured: ''
 - id: J55
-  kind: J
+  year: '2026'
   topics: Vision
   title: Domain-shift AI technology for vendor-agnostic multiple macular disease detection from 3D OCT scans
   authors: Ziqi Tang, Yu Han Zhang, An Ran Ran, Truong X Nguyen, Shu Yi Zhang, Da Wei Yang, Dan Qi Fang, Xiao Yan Hu, Xi Wang, Marten Brelen, Danny SC Ng, Cherie YK Wong, Vivian WK Hui, Timothy PH Lin, Carmen KM Chan, Hunter KL Yuen, Ben NM Lam, Mary Ho, Victor TT Chan, Andrew CY Mak, Wilson WK Yip, Alvin L Young, Sunny CL Au, Tiffany HL Ong, Kenneth KW Li, Nelson KF Yip, Victor SC Chu, Tracy HT Lai, Jeffrey YT Tse, Yi Han Lau, Vivian SM Lam, Kaiser HC Sham, Ryan CM Choi, Triet T Nguyen, Sobha Sivaprasad, Hao Yu Chen, Hong Yang Jiang, Qing Hua He, Clement C Tham, Timothy YY Lai, Simon KH Szeto, Pheng-Ann Heng, and Carol Y Cheung
   journal: JAMA Ophthalmology
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22Domain-shift%20AI%20technology%20for%20vendor-agnostic%20multiple%20macular%20disease%20detection%20from%203D%20OCT%20scans%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1001/jamaophthalmol.2026.0029
+  short_authors: Ziqi Tang, Yu Han Zhang, …, Xi Wang, …, Carol Y Cheung
 - id: J56
-  kind: J
+  year: '2026'
   topics: Networks
   title: Budget-constrained outbreak detection and tracking via evolutionary optimization in complex networks
   authors: Bo Gao, Yuxuan Yang, Xi Wang, Zhenzhen Li, Jing Wang, and Yang Liu
   journal: Physica Scripta
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22Budget-constrained%20outbreak%20detection%20and%20tracking%20via%20evolutionary%20optimization%20in%20complex%20networks%22
-  code: ''
-  featured: ''
-- id: J34
-  kind: J
-  topics: Cancer
-  title: Automated Deep Learning–based Detection and Segmentation of Lung Tumors at CT Imaging
-  authors: Mehr Kashyap, Xi Wang, Neil Panjwani, Mohammad Hasan, Qin Zhang, Charles Huang, Karl Bush, Peng Dong, Sandra Zaky, Billy Loo, Maximilian Diehn, Alexander Chin, Lucas Vitzthum, Lei Xing, Ruijiang Li, and Michael F. Gensheimer
-  journal: Radiology
-  year: 2025
-  url: https://doi.org/10.1148/radiol.233029
-  code: ''
-  featured: ''
-- id: J38
-  kind: J
-  topics: Networks
-  title: Multi-hop centralized seeding strategy for influence maximization in information limited networks
-  authors: Bo Gao, Shiyi Gao, Xi Wang, Juan Zhang, Fanyu Bu, and Yang Liu
-  journal: 'Physica A: Statistical Mechanics and its Applications'
-  year: '2025'
-  url: https://scholar.google.com/scholar?q=%22Multi-hop%20centralized%20seeding%20strategy%20for%20influence%20maximization%20in%20information%20limited%20networks%22
-  code: ''
-  featured: ''
-- id: J39
-  kind: J
-  topics: Cancer
-  title: 'Artificial intelligence in predicting efficacy and toxicity of immunotherapy: applications, challenges, and future directions'
-  authors: Qiang Wen, Liang Qiu, Chenhui Qiu, Keying Che, Renya Zeng, Xi Wang, Pingdong Cao, Lei Xing, Zhe Yang, and Jinming Yu
-  journal: Cancer Letters
-  year: '2025'
-  url: https://scholar.google.com/scholar?q=%22Artificial%20intelligence%20in%20predicting%20efficacy%20and%20toxicity%20of%20immunotherapy%3A%20applications%2C%20challenges%2C%20and%20future%20directions%22
-  code: ''
-  featured: ''
-- id: J42
-  kind: J
-  topics: Cancer
-  title: 'Deep Learning in Breast Cancer Imaging: A Decade of Progress and Future Directions'
-  authors: Luyang Luo, Xi Wang, Yi Lin, Xiaoqi Ma, Andong Tan, Ronald Chan, Varut Vardhanabhuti, Winnie CW Chu, Kwang-Ting Cheng, Hao Chen
-  journal: IEEE Reviews in Biomedical Engineering
-  year: 2025
-  url: https://doi.org/10.1109/RBME.2024.3357877
-  code: ''
-  featured: ''
-- id: J44
-  kind: J
-  topics: Cancer
-  title: 'FreeTumor: Large-scale generative tumor synthesis in computed tomography images for improving tumor recognition'
-  authors: Linshan Wu, Jiaxin Zhuang, Yanning Zhou, Sunan He, Jiabo Ma, Luyang Luo, Xi Wang, Xuefeng Ni, Xiaoling Zhong, Mingxiang Wu, Yinghua Zhao, Xiaohui Duan, Varut Vardhanabhuti, Pranav Rajpurkar, and Hao Chen
-  journal: Nature Communications
-  year: 2025
-  url: https://doi.org/10.1038/s41467-025-66071-6
-  code: https://github.com/Luffy03/FreeTumor
-  featured: ''
-- id: J50
-  kind: J
-  topics: Cancer
-  title: Deep learning radiomics for the prediction of epidermal growth factor receptor mutation status based on MRI in brain metastasis from lung adenocarcinoma patients
-  authors: Pingdong Cao, Xiao Jia, Xi Wang, Liyuan Fan, Zheng Chen, Yuanyuan Zhao, Jian Zhu, and Qiang Wen
-  journal: BMC Cancer
-  year: '2025'
-  url: https://scholar.google.com/scholar?q=%22Deep%20learning%20radiomics%20for%20the%20prediction%20of%20epidermal%20growth%20factor%20receptor%20mutation%20status%20based%20on%20MRI%20in%20brain%20metastasis%20from%20lung%20adenocarcinoma%20patients%22
-  code: ''
-  featured: ''
-- id: J27
-  kind: J
-  topics: Vision
-  title: 'Deep learning-based image quality assessment for optical coherence tomography macular scans: a multicentre study'
-  authors: Ziqi Tang*, Xi Wang*, Hao Chen, Pheng-Ann Heng, Clement C. Tham, Carol Y. Cheung et al.
-  journal: British Journal of Ophthalmology
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Deep%20learning-based%20image%20quality%20assessment%20for%20optical%20coherence%20tomography%20macular%20scans%3A%20a%20multicentre%20study%22
-  code: ''
-  featured: ''
-- id: J31
-  kind: J
-  topics: Networks
-  title: Efficient approaches for attaining epidemic-free networks with minimum edge removal set
-  authors: Yang Liu, Guangbo Liang, Xi Wang†, Peican Zhu, and Zhen Wang†
-  journal: Communications in Nonlinear Science and Numerical Simulation
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Efficient%20approaches%20for%20attaining%20epidemic-free%20networks%20with%20minimum%20edge%20removal%20set%22
-  code: ''
-  featured: ''
-- id: J51
-  kind: J
-  topics: Vision
-  title: An artificial intelligence system for screening and recommending the treatment modalities for retinopathy of prematurity
-  authors: Yaling Liu, Yueshanyi Du, Xi Wang, Xinyu Zhao, Sifan Zhang, Zhen Yu, Zhenquan Wu, Dimitrios P Ntentakis, Ruyin Tian, Yi Chen, Cui Wang, Xue Yao, Ruijiang Li, Pheng-Ann Heng, and Guoming Zhang
-  journal: The Asia-Pacific Journal of Ophthalmology
-  year: '2023'
-  url: https://scholar.google.com/scholar?q=%22An%20artificial%20intelligence%20system%20for%20screening%20and%20recommending%20the%20treatment%20modalities%20for%20retinopathy%20of%20prematurity%22
-  code: ''
-  featured: ''
-- id: J52
-  kind: J
-  topics: Cancer
-  title: Liquid biopsy biomarkers to guide immunotherapy in breast cancer
-  authors: Jinghan Yang, Liang Qiu, Xi Wang, Xi Chen, Pingdong Cao, Zhe Yang, and Qiang Wen
-  journal: Frontiers in Immunology
-  year: '2023'
-  url: https://scholar.google.com/scholar?q=%22Liquid%20biopsy%20biomarkers%20to%20guide%20immunotherapy%20in%20breast%20cancer%22
-  code: ''
-  featured: ''
-- id: J53
-  kind: J
-  topics: Networks
-  title: Diffusion source inference for large-scale complex networks based on network percolation
-  authors: Yang Liu, Xiaoqi Wang, Xi Wang, Zhen Wang, and Jürgen Kurths
-  journal: IEEE Transactions on Neural Networks and Learning Systems
-  year: '2023'
-  url: https://scholar.google.com/scholar?q=%22Diffusion%20source%20inference%20for%20large-scale%20complex%20networks%20based%20on%20network%20percolation%22
-  code: ''
-  featured: ''
-- id: J33
-  kind: J
-  topics: Vision
-  title: 'Three-dimensional multi-task deep learning model to detect glaucomatous optic neuropathy and myopic features from optical coherence tomography scans: a retrospective multi-centre study'
-  authors: An-Ran Ran*, Xi Wang*, Poemen P Chan, Noel C Chan, Mandy O M Wong, Hon-Wah Yung, Robert T Chang, Suria S Mannil, Yih Chung Tham, Ching-Yu Cheng, Hao Chen, Fei Li, Zhang Xiulan, Pheng-Ann Heng, Clement C Tham, Carol Y Cheung
-  journal: Frontiers in Medicine
-  year: '2022'
-  url: https://scholar.google.com/scholar?q=%22Three-dimensional%20multi-task%20deep%20learning%20model%20to%20detect%20glaucomatous%20optic%20neuropathy%20and%20myopic%20features%20from%20optical%20coherence%20tomography%20scans%3A%20a%20retrospective%20multi-centre%20study%22
-  code: ''
-  featured: ''
-- id: J45
-  kind: J
-  topics: ''
-  title: 'Rethinking annotation granularity for overcoming shortcuts in deep learning–based radiograph diagnosis: a multicenter study'
-  authors: Luyang Luo, Hao Chen, Yongjie Xiao, Yanning Zhou, Xi Wang, Varut Vardhanabhuti, Mingxiang Wu, Chu Han, Zaiyi Liu, Fang, Xin Hao Benjamin, TSOUGENIS Efstratios, Huangjing Lin, and Pheng-Ann Heng
-  journal: 'Radiology: Artificial Intelligence'
-  year: '2022'
-  url: https://scholar.google.com/scholar?q=%22Rethinking%20annotation%20granularity%20for%20overcoming%20shortcuts%20in%20deep%20learning%E2%80%93based%20radiograph%20diagnosis%3A%20a%20multicenter%20study%22
-  code: ''
-  featured: ''
-- id: J46
-  kind: J
-  topics: Vision
-  title: 'A multitask deep-learning system to classify diabetic macular edema for different optical coherence tomography devices: a multicenter analysis'
-  authors: Fangyao Tang, Xi Wang, Carol Y. Cheung, Pheng-Ann Heng, et al.
-  journal: Diabetes Care
-  year: '2021'
-  url: https://scholar.google.com/scholar?q=%22A%20multitask%20deep-learning%20system%20to%20classify%20diabetic%20macular%20edema%20for%20different%20optical%20coherence%20tomography%20devices%3A%20a%20multicenter%20analysis%22
-  code: ''
-  featured: ''
-- id: J47
-  kind: J
-  topics: Cancer Pathology
-  title: Dual-path network with synergistic grouping loss and evidence driven risk stratification for whole slide cervical image analysis
-  authors: Huangjing Lin, Hao Chen, Xi Wang, Qiong Wang, and Pheng-Ann Heng
-  journal: Medical Image Analysis
-  year: '2021'
-  url: https://scholar.google.com/scholar?q=%22Dual-path%20network%20with%20synergistic%20grouping%20loss%20and%20evidence%20driven%20risk%20stratification%20for%20whole%20slide%20cervical%20image%20analysis%22
-  code: ''
-  featured: ''
-- id: J14
-  kind: J
-  topics: Supervision Vision
-  title: 'UD-MIL: uncertainty-driven deep multiple instance learning for OCT image classification'
-  authors: Xi Wang*, Fangyao Tang*, Hao Chen, Luyang Luo, Ziqi Tang, An-Ran Ran, Carol Y. Cheung, and Pheng-Ann Heng
-  journal: IEEE Journal of Biomedical and Health Informatics
-  year: '2020'
-  url: https://scholar.google.com/scholar?q=%22UD-MIL%3A%20uncertainty-driven%20deep%20multiple%20instance%20learning%20for%20OCT%20image%20classification%22
-  code: ''
-  featured: ''
-- id: J48
-  kind: J
-  topics: Supervision
-  title: Deep mining external imperfect data for chest X-ray disease screening
-  authors: Luyang Luo, Lequan Yu, Hao Chen, Quande Liu, Xi Wang, Jiaqi Xu, and Pheng-Ann Heng
-  journal: IEEE Transactions on Medical Imaging
-  year: '2020'
-  url: https://scholar.google.com/scholar?q=%22Deep%20mining%20external%20imperfect%20data%20for%20chest%20X-ray%20disease%20screening%22
-  code: ''
-  featured: ''
-- id: J49
-  kind: J
-  topics: Vision
-  title: 'Detection of glaucomatous optic neuropathy with spectral-domain optical coherence tomography: a retrospective training and validation deep-learning analysis'
-  authors: An-Ran Ran, Carol Y Cheung, Xi Wang, Hao Chen, Pheng-Ann Heng, et al.
-  journal: The Lancet Digital Health
-  year: '2019'
-  url: https://scholar.google.com/scholar?q=%22Detection%20of%20glaucomatous%20optic%20neuropathy%20with%20spectral-domain%20optical%20coherence%20tomography%3A%20a%20retrospective%20training%20and%20validation%20deep-learning%20analysis%22
-  code: ''
-  featured: ''
-- id: J57
-  kind: J
-  topics: Networks
-  title: Framework of evolutionary algorithm for investigation of influential nodes in complex network
-  authors: Yang Liu, Xi Wang, and Jürgen Kurths
-  journal: IEEE Transactions on Evolutionary Computation
-  year: '2019'
-  url: https://scholar.google.com/scholar?q=%22Framework%20of%20evolutionary%20algorithm%20for%20investigation%20of%20influential%20nodes%20in%20complex%20network%22
-  code: ''
-  featured: ''
-- id: J58
-  kind: J
-  topics: Networks
-  title: Optimization of targeted node set in complex networks under percolation and selection
-  authors: Yang Liu, Xi Wang, and Jürgen Kurths
-  journal: Physical Review E
-  year: '2018'
-  url: https://scholar.google.com/scholar?q=%22Optimization%20of%20targeted%20node%20set%20in%20complex%20networks%20under%20percolation%20and%20selection%22
-  code: ''
-  featured: ''
+  url: https://researchportal.hkust.edu.hk/en/publications/budget-constrained-outbreak-detection-and-tracking-via-evolutiona/
 - id: C10
-  kind: C
+  year: '2026'
   topics: Networks
   title: 'BotVA: combating social bots via variational feature augmentation and adversarial graph learning'
   authors: Longlong Zhang, Xi Wang, Hongyi Nie, Zeqing Zhang, Huixiang Zhang, Hongping Wang, and Yang Liu
   journal: IJCAI
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22BotVA%3A%20combating%20social%20bots%20via%20variational%20feature%20augmentation%20and%20adversarial%20graph%20learning%22
-  code: ''
-  featured: Networks
-  topic_only: true
+  url: https://ijcai.org/proceedings/2026/358
 - id: C11
-  kind: C
+  year: '2026'
   topics: Networks
   title: 'RABot: reinforcement-guided graph augmentation for imbalanced and noisy social bot detection'
   authors: Longlong Zhang, Xi Wang, Haotong Du, Yangyi Xu, Zhuo Liu, and Yang Liu
   journal: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)
-  year: '2026'
-  url: https://scholar.google.com/scholar?q=%22RABot%3A%20reinforcement-guided%20graph%20augmentation%20for%20imbalanced%20and%20noisy%20social%20bot%20detection%22
-  code: ''
-  featured: Networks
-  topic_only: true
-- id: C4
-  kind: C
-  topics: Vision Longitudinal
-  title: Coarse-to-fine latent diffusion model for glaucoma forecast on sequential fundus images
-  authors: Yuhan Zhang, Kun Huang, Xikai Yang, Xiao Ma, Jian Wu, Ningli Wang, Xi Wang†, Pheng-Ann Heng
-  journal: MICCAI
-  year: 2024
-  url: https://doi.org/10.1007/978-3-031-72086-4_16
-  code: https://github.com/ZhangYH0502/C2F-LDM
-  featured: Vision Longitudinal
-- id: C5
-  kind: C
-  topics: Supervision
-  title: Semi-supervised class imbalanced deep learning for cardiac MRI segmentation
-  authors: Yuchen Yuan, Xi Wang†, Xikai Yang, Pheng-Ann Heng
-  journal: MICCAI
-  year: 2023
-  url: https://doi.org/10.1007/978-3-031-43901-8_44
-  code: ''
-  featured: Supervision
-- id: C2
-  kind: C
-  topics: Vision
-  title: Unifying structure analysis and surrogate-driven function regression for glaucoma OCT image screening
-  authors: Xi Wang, Hao Chen, Luyang Luo, An-Ran Ran, Poemen P. Chan, Clement C. Tham, Carol Y. Cheung, and Pheng-Ann Heng
-  journal: International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)
-  year: '2019'
-  url: https://doi.org/10.1007/978-3-030-32239-7_5
-  code: ''
-  featured: Vision
-- id: C3
-  kind: C
-  topics: Supervision Cancer Pathology
-  title: Weakly supervised learning for whole slide lung cancer image classification
-  authors: Xi Wang, Hao Chen, Caixia Gan, Huangjing Lin, Qi Dou, Qitao Huang, Muyan Cai, and Pheng-Ann Heng
-  journal: International Conference on Medical Imaging with Deep Learning (MIDL)
-  year: '2018'
-  url: https://openreview.net/forum?id=SJwod1hjz
-  code: ''
-  featured: Pathology
+  url: https://arxiv.org/abs/2602.21749
+  label: Preprint
 - id: C1
-  kind: C
+  year: '2026'
   topics: ''
   title: Neural memory ODE-driven sequence modeling with graph-aware fusion for thoracolumbar fracture classification
   authors: Dehan Li, LiTai Ma, Xi Wang, Yi Deng, Zhang Yi, and Lei Xu
   journal: IEEE International Conference on Systems, Man, and Cybernetics (IEEE SMC)
-  year: '2026'
   url: https://ieeexplore.ieee.org/document/11788599
-  code: ''
-  featured: ''
 - id: C6
-  kind: C
+  year: '2026'
   topics: Vision
   title: Adapting ordinal-risk alignment for clinically safe diabetic retinopathy grading
   authors: Yuhan Zhang, Xi Wang, Mingchao Li, Xiao Ma, Wufeng Xue, and Dong Ni
   journal: MICCAI
-  year: '2026'
   url: https://papers.miccai.org/miccai-2026/0030-Paper0916.html
-  code: ''
-  featured: ''
 - id: C7
-  kind: C
+  year: '2026'
   topics: ''
   title: Real-time hardware-free HIFU interference suppression via teacher-student diffusion framework
   authors: Dejia Cai, Ali Abdollahi, Xi Wang, Kun Yang, Zhaohui Guo, Xiaowei Zhou, and Hao Chen
   journal: MICCAI
-  year: '2026'
   url: https://papers.miccai.org/miccai-2026/0862-Paper2888.html
-  code: ''
-  featured: ''
 - id: C8
-  kind: C
+  year: '2026'
   topics: Models Pathology
   title: 'MEC: a multi-expert consultation framework for synergizing frozen foundation models in whole slide image analysis'
   authors: Zongyi Chen, Yu Liang, Weiping Lin, Rui Chen, Baptiste Magnier, Xi Wang, and Liansheng Wang
   journal: MICCAI
-  year: '2026'
   url: https://papers.miccai.org/miccai-2026/0625-Paper1547.html
-  code: ''
-  featured: ''
+- id: J17
+  year: '2025'
+  topics: Cancer Pathology
+  title: 'Development and validation of an artificial intelligence system for triple-negative breast cancer identification and prognosis prediction: a multicentre retrospective study'
+  authors: Xiu-Ming Zhang*, Hua-Jun Zhou*, Qing Chen*, Xi Wang*, Yu-Juan Fu*, Cheng Jin, Feng-Tao Zhou, Jing-Ping Wang, Qiu-Yu Cai, Ji-Li Wang, Bo Luo, Mao-Tong Hu, Cai-Yun Yao, Xia Yang, Ya-Li Xu, Jing Zhang, Hao Chen
+  journal: eClinicalMedicine
+  url: https://doi.org/10.1016/j.eclinm.2025.103557
+  short_authors: Xiu-Ming Zhang*, Hua-Jun Zhou*, Qing Chen*, Xi Wang*, …, Hao Chen
+- id: J16
+  year: '2025'
+  topics: Models Cancer
+  title: Generalist medical foundation model improves prostate cancer segmentation from multimodal MRI images
+  authors: Yuhan Zhang, Xiao Ma, Mingchao Li, Kun Huang, Jie Zhu, Miao Wang, Xi Wang†, Menglin Wu†, Pheng-Ann Heng†
+  journal: npj Digital Medicine
+  url: https://doi.org/10.1038/s41746-025-01756-2
+- id: J19
+  year: '2025'
+  topics: Supervision
+  title: Effective semi-supervised medical image segmentation with probabilistic representations and prototype learning
+  authors: Yuchen Yuan, Xi Wang†, Xikai Yang, Pheng-Ann Heng
+  journal: IEEE Transactions on Medical Imaging
+  url: https://doi.org/10.1109/TMI.2024.3484166
+  resources:
+    Code: https://github.com/IsYuchenYuan/PPC
+- id: J24
+  year: '2025'
+  topics: Longitudinal
+  title: Temporal-multimodal consistency alignment for Alzheimer’s cognitive assessment prediction
+  authors: Xikai Yang, Xilin Dang, Jinyue Cai, Jinpeng Li, Xi Wang†, and Pheng-Ann Heng
+  journal: Medical Physics
+  url: https://doi.org/10.1002/mp.17767
+- id: J18
+  year: '2025'
+  topics: ''
+  title: 'PAL: boosting skin lesion segmentation via probabilistic attribute learning'
+  authors: Yuchen Yuan, Xi Wang†, Jinpeng Li†, Guangyong Chen, Pheng-Ann Heng
+  journal: IEEE Transactions on Medical Imaging
+  url: https://doi.org/10.1109/TMI.2025.3588167
+  resources:
+    Code: https://github.com/IsYuchenYuan/PAL
+- id: J20
+  year: '2025'
+  topics: Vision Longitudinal
+  title: Multi-scale spatio-temporal transformer-based imbalanced longitudinal learning for glaucoma forecasting from irregular time series images
+  authors: Xikai Yang*, Jian Wu*, Xi Wang†, Yuchen Yuan, Jinpeng Li, Guangyong Chen, Ning Li Wang†, and Pheng-Ann Heng
+  journal: IEEE Journal of Biomedical and Health Informatics
+  url: https://doi.org/10.1109/JBHI.2024.3523298
+- id: J34
+  year: '2025'
+  topics: Cancer
+  title: Automated deep learning–based detection and segmentation of lung tumors at CT imaging
+  authors: Mehr Kashyap, Xi Wang, Neil Panjwani, Mohammad Hasan, Qin Zhang, Charles Huang, Karl Bush, Peng Dong, Sandra Zaky, Billy Loo, Maximilian Diehn, Alexander Chin, Lucas Vitzthum, Lei Xing, Ruijiang Li, and Michael F. Gensheimer
+  journal: Radiology
+  url: https://doi.org/10.1148/radiol.233029
+  short_authors: Mehr Kashyap, Xi Wang, …, Michael F. Gensheimer
+- id: J38
+  year: '2025'
+  topics: Networks
+  title: Multi-hop centralized seeding strategy for influence maximization in information limited networks
+  authors: Bo Gao, Shiyi Gao, Xi Wang, Juan Zhang, Fanyu Bu, and Yang Liu
+  journal: 'Physica A: Statistical Mechanics and its Applications'
+  url: https://doi.org/10.1016/j.physa.2025.130967
+- id: J39
+  year: '2025'
+  topics: Cancer
+  title: 'Artificial intelligence in predicting efficacy and toxicity of immunotherapy: applications, challenges, and future directions'
+  authors: Qiang Wen, Liang Qiu, Chenhui Qiu, Keying Che, Renya Zeng, Xi Wang, Pingdong Cao, Lei Xing, Zhe Yang, and Jinming Yu
+  journal: Cancer Letters
+  url: https://pubmed.ncbi.nlm.nih.gov/40532816/
+- id: J42
+  year: '2025'
+  topics: Cancer
+  title: 'Deep learning in breast cancer imaging: a decade of progress and future directions'
+  authors: Luyang Luo, Xi Wang, Yi Lin, Xiaoqi Ma, Andong Tan, Ronald Chan, Varut Vardhanabhuti, Winnie CW Chu, Kwang-Ting Cheng, Hao Chen
+  journal: IEEE Reviews in Biomedical Engineering
+  url: https://doi.org/10.1109/RBME.2024.3357877
+  badge: Featured Article · Highly Cited Paper
+- id: J44
+  year: '2025'
+  topics: Cancer
+  title: Large-scale generative tumor synthesis in computed tomography images for improving tumor recognition
+  authors: Linshan Wu, Jiaxin Zhuang, Yanning Zhou, Sunan He, Jiabo Ma, Luyang Luo, Xi Wang, Xuefeng Ni, Xiaoling Zhong, Mingxiang Wu, Yinghua Zhao, Xiaohui Duan, Varut Vardhanabhuti, Pranav Rajpurkar, and Hao Chen
+  journal: Nature Communications
+  url: https://doi.org/10.1038/s41467-025-66071-6
+  short_authors: Linshan Wu, Jiaxin Zhuang, …, Xi Wang, …, Hao Chen
+  resources:
+    Code: https://github.com/Luffy03/FreeTumor
+    Model: https://huggingface.co/Luffy503/FreeTumor
+    Dataset: https://huggingface.co/datasets/Luffy503/FreeTumor
+- id: J50
+  year: '2025'
+  topics: Cancer
+  title: Deep learning radiomics for the prediction of epidermal growth factor receptor mutation status based on MRI in brain metastasis from lung adenocarcinoma patients
+  authors: Pingdong Cao, Xiao Jia, Xi Wang, Liyuan Fan, Zheng Chen, Yuanyuan Zhao, Jian Zhu, and Qiang Wen
+  journal: BMC Cancer
+  url: https://doi.org/10.1186/s12885-025-13823-8
 - id: C9
-  kind: C
+  year: '2025'
   topics: Models
   title: 'Bio2Vol: Adapting 2D biomedical foundation models for volumetric medical image segmentation'
   authors: Jiaxin Zhuang, Linshan Wu, Xuefeng Ni, Xi Wang, Liansheng Wang, and Hao Chen
   journal: International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)
-  year: '2025'
-  url: https://scholar.google.com/scholar?q=%22Bio2Vol%3A%20Adapting%202D%20biomedical%20foundation%20models%20for%20volumetric%20medical%20image%20segmentation%22
-  code: ''
-  featured: ''
+  url: https://papers.miccai.org/miccai-2025/paper/1852_paper.pdf
+  label: PDF
+- id: J23
+  year: '2024'
+  topics: Vision
+  title: 'Developing a privacy-preserving deep learning model for glaucoma detection: a multi-centre study with federated learning'
+  authors: An-Ran Ran*, Xi Wang*, Pheng-Ann Heng, Clement C. Tham, Carol Y. Cheung et al.
+  journal: British Journal of Ophthalmology
+  url: https://pubmed.ncbi.nlm.nih.gov/37857452/
+- id: J27
+  year: '2024'
+  topics: Vision
+  title: 'Deep learning-based image quality assessment for optical coherence tomography macular scans: a multicentre study'
+  authors: Ziqi Tang*, Xi Wang*, Hao Chen, Pheng-Ann Heng, Clement C. Tham, Carol Y. Cheung et al.
+  journal: British Journal of Ophthalmology
+  url: https://doi.org/10.1136/bjo-2023-323871
+- id: C4
+  year: '2024'
+  topics: Vision Longitudinal
+  title: Coarse-to-fine latent diffusion model for glaucoma forecast on sequential fundus images
+  authors: Yuhan Zhang, Kun Huang, Xikai Yang, Xiao Ma, Jian Wu, Ningli Wang, Xi Wang†, Pheng-Ann Heng
+  journal: MICCAI
+  url: https://doi.org/10.1007/978-3-031-72086-4_16
+  resources:
+    Code: https://github.com/ZhangYH0502/C2F-LDM
+    PDF: https://papers.miccai.org/miccai-2024/paper/0498_paper.pdf
+- id: J29
+  year: '2024'
+  topics: Networks
+  title: Fast outbreak sense and effective source inference via minimum observer set
+  authors: Yang Liu*, Xi Wang*, Xiaoqi Wang, and Zhen Wang
+  journal: IEEE/ACM Transactions on Networking
+  url: https://doi.org/10.1109/TNET.2024.3382546
+- id: J30
+  year: '2024'
+  topics: Networks
+  title: Efficient continuous network dismantling
+  authors: Yang Liu, Xiaoqi Chen, Xi Wang†, Zhen Su†, and Zhen Wang†
+  journal: 'IEEE Transactions on Systems, Man, and Cybernetics: Systems'
+  url: https://doi.org/10.1109/TSMC.2024.3496694
+- id: J28
+  year: '2024'
+  topics: Networks
+  title: Individual-centralized seeding strategy for influence maximization in information-limited networks
+  authors: Yang Liu, Xiaoqi Wang, Xi Wang†, Li Yan, Sinuo Zhao, Zhen Wang†
+  journal: Journal of the Royal Society Interface
+  url: https://doi.org/10.1098/rsif.2023.0625
+- id: J31
+  year: '2024'
+  topics: Networks
+  title: Efficient approaches for attaining epidemic-free networks with minimum edge removal set
+  authors: Yang Liu, Guangbo Liang, Xi Wang†, Peican Zhu, and Zhen Wang†
+  journal: Communications in Nonlinear Science and Numerical Simulation
+  url: https://doi.org/10.1016/j.cnsns.2023.107753
+- id: J41
+  year: '2024'
+  topics: Cancer
+  title: Development and validation of an interpretable model integrating multimodal information for improving ovarian cancer diagnosis
+  authors: Huiling Xiang, Yongjie Xiao, Fang Li, Chunyan Li, Lixian Liu, Tingting Deng, Cuiju Yan, Fengtao Zhou, Xi Wang, Jinjing Ou, Qingguang Lin, Ruixia Hong, Lishu Huang, Luyang Luo, Huangjing Lin, Xi Lin, Hao Chen
+  journal: Nature Communications
+  url: https://doi.org/10.1038/s41467-024-46700-2
+  short_authors: Huiling Xiang, Yongjie Xiao, …, Xi Wang, …, Hao Chen
+  resources:
+    Code: https://github.com/Xiao-OMG/OvcaFinder
 - id: C12
-  kind: C
+  year: '2024'
   topics: ''
   title: Noise level adaptive diffusion model for robust reconstruction of accelerated MRI
   authors: Shoujin Huang, Guanxiong Luo, Xi Wang, Ziran Chen, Yuwan Wang, Huaishui Yang, Pheng-Ann Heng, Lingyan Zhang, Mengye Lyu
   journal: International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Noise%20level%20adaptive%20diffusion%20model%20for%20robust%20reconstruction%20of%20accelerated%20MRI%22
-  code: ''
-  featured: ''
+  url: https://papers.miccai.org/miccai-2024/564-Paper1511.html
+  resources:
+    PDF: https://papers.miccai.org/miccai-2024/paper/1511_paper.pdf
 - id: C13
-  kind: C
+  year: '2024'
   topics: Cancer
   title: Decoupling feature representations of ego and other modalities for incomplete multi-modal brain tumor segmentation
   authors: Kaixiang Yang, Wenqi Shan, Xudong Li, Xuan Wang, Xikai Yang, Xi Wang, Pheng-Ann Heng, Qiang Li, and Zhiwei Wang
   journal: IEEE International Conference on Bioinformatics and Biomedicine (IEEE BIBM)
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Decoupling%20feature%20representations%20of%20ego%20and%20other%20modalities%20for%20incomplete%20multi-modal%20brain%20tumor%20segmentation%22
-  code: ''
-  featured: ''
+  url: https://repository.hkust.edu.hk/ir/Record/1783.1-148525
 - id: C14
-  kind: C
+  year: '2024'
   topics: ''
   title: Infant hippocampal segmentation in ultra-low-field MRI using external datasets with diverse field strengths
   authors: Weichen Zhou, Jingyu Li, Xi Wang, Yuwan Wang, and Mengye Lyu
   journal: MICCAI-LISA workshop
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Infant%20hippocampal%20segmentation%20in%20ultra-low-field%20MRI%20using%20external%20datasets%20with%20diverse%20field%20strengths%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1007/978-3-031-83008-2_3
+  badge: Third Place · LISA Challenge
 - id: C15
-  kind: C
+  year: '2024'
   topics: ''
   title: Adaptive loss-aware modulation for multimedia retrieval
   authors: Jian Zhu, Yu Cui, Lei Liu, Zeyi Sun, Yuyang Dai, Xi Wang, Cheng Luo, and Li-Rong Dai
   journal: IEEE International Conference on Data Mining
-  year: '2024'
-  url: https://scholar.google.com/scholar?q=%22Adaptive%20loss-aware%20modulation%20for%20multimedia%20retrieval%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1109/ICDM59182.2024.00072
+- id: J21
+  year: '2023'
+  topics: Cancer
+  title: 'Deep learning-assisted diagnosis of breast lesions on US images: a multivendor, multicenter study'
+  authors: Huiling Xiang*, Xi Wang*, Min Xu, Yuhua Zhang, Shue Zeng, Chunyan Li, Lixian Liu, Tingting Deng, Guoxue Tang, Cuiju Yan, Jinjing Ou, Qingguang Lin, Jiehua He, Peng Sun, Anhua Li, Hao Chen, Pheng-Ann Heng, Xi Lin
+  journal: 'Radiology: Artificial Intelligence'
+  url: https://doi.org/10.1148/ryai.220185
+  short_authors: Huiling Xiang*, Xi Wang*, …, Xi Lin
+- id: J15
+  year: '2023'
+  topics: Supervision Cancer
+  title: Cancer immunotherapy response prediction from multi-modal clinical and image data using semi-supervised deep learning
+  authors: Xi Wang*, Yuming Jiang*, Hao Chen, Taojun Zhang, Zhen Han, Chuanli Chen, Qingyu Yuan, Wenjun Xiong, Wei Wang, Guoxin Li, Pheng-Ann Heng, Ruijiang Li
+  journal: Radiotherapy and Oncology
+  url: https://doi.org/10.1016/j.radonc.2023.109793
+  short_authors: Xi Wang*, Yuming Jiang*, …, Ruijiang Li
+- id: J22
+  year: '2023'
+  topics: Supervision Cancer Pathology
+  title: Single-cell heterogeneity-aware transformer-guided multiple instance learning for cancer aneuploidy prediction from whole slide histopathology images
+  authors: Feiyang Yu*, Xi Wang*, Rasoul Sali, and Ruijiang Li
+  journal: IEEE Journal of Biomedical and Health Informatics
+  url: https://doi.org/10.1109/JBHI.2023.3262454
+- id: C5
+  year: '2023'
+  topics: Supervision
+  title: Semi-supervised class imbalanced deep learning for cardiac MRI segmentation
+  authors: Yuchen Yuan, Xi Wang†, Xikai Yang, Pheng-Ann Heng
+  journal: MICCAI
+  url: https://doi.org/10.1007/978-3-031-43901-8_44
+- id: J32
+  year: '2023'
+  topics: Networks
+  title: Diffusion containment in complex networks through collective influence of connections
+  authors: Yang Liu, Guangbo Liang, Xi Wang†, Zhuoyu Wang, Peican Zhu, and Zhen Wang†
+  journal: IEEE Transactions on Information Forensics and Security
+  url: https://doi.org/10.1109/TIFS.2023.3338423
+- id: J10
+  year: '2023'
+  topics: Supervision Vision
+  title: Deep semi-supervised multiple instance learning with self-correction for DME classification from OCT images
+  authors: Xi Wang, Fangyao Tang, Hao Chen, Carol Y. Cheung, and Pheng-Ann Heng
+  journal: Medical Image Analysis
+  url: https://doi.org/10.1016/j.media.2022.102673
+- id: J51
+  year: '2023'
+  topics: Vision
+  title: An artificial intelligence system for screening and recommending the treatment modalities for retinopathy of prematurity
+  authors: Yaling Liu, Yueshanyi Du, Xi Wang, Xinyu Zhao, Sifan Zhang, Zhen Yu, Zhenquan Wu, Dimitrios P Ntentakis, Ruyin Tian, Yi Chen, Cui Wang, Xue Yao, Ruijiang Li, Pheng-Ann Heng, and Guoming Zhang
+  journal: The Asia-Pacific Journal of Ophthalmology
+  url: https://doi.org/10.1097/APO.0000000000000638
+  short_authors: Yaling Liu, Yueshanyi Du, Xi Wang, …, Guoming Zhang
+- id: J52
+  year: '2023'
+  topics: Cancer
+  title: Liquid biopsy biomarkers to guide immunotherapy in breast cancer
+  authors: Jinghan Yang, Liang Qiu, Xi Wang, Xi Chen, Pingdong Cao, Zhe Yang, and Qiang Wen
+  journal: Frontiers in Immunology
+  url: https://doi.org/10.3389/fimmu.2023.1303491
+- id: J53
+  year: '2023'
+  topics: Networks
+  title: Diffusion source inference for large-scale complex networks based on network percolation
+  authors: Yang Liu, Xiaoqi Wang, Xi Wang, Zhen Wang, and Jürgen Kurths
+  journal: IEEE Transactions on Neural Networks and Learning Systems
+  url: https://doi.org/10.1109/TNNLS.2023.3321767
+- id: J33
+  year: '2022'
+  topics: Vision
+  title: 'Three-dimensional multi-task deep learning model to detect glaucomatous optic neuropathy and myopic features from optical coherence tomography scans: a retrospective multi-centre study'
+  authors: An-Ran Ran*, Xi Wang*, Poemen P Chan, Noel C Chan, Mandy O M Wong, Hon-Wah Yung, Robert T Chang, Suria S Mannil, Yih Chung Tham, Ching-Yu Cheng, Hao Chen, Fei Li, Zhang Xiulan, Pheng-Ann Heng, Clement C Tham, Carol Y Cheung
+  journal: Frontiers in Medicine
+  url: https://doi.org/10.3389/fmed.2022.860574
+  short_authors: An-Ran Ran*, Xi Wang*, …, Carol Y Cheung
+- id: J45
+  year: '2022'
+  topics: ''
+  title: 'Rethinking annotation granularity for overcoming shortcuts in deep learning–based radiograph diagnosis: a multicenter study'
+  authors: Luyang Luo, Hao Chen, Yongjie Xiao, Yanning Zhou, Xi Wang, Varut Vardhanabhuti, Mingxiang Wu, Chu Han, Zaiyi Liu, Fang, Xin Hao Benjamin, TSOUGENIS Efstratios, Huangjing Lin, and Pheng-Ann Heng
+  journal: 'Radiology: Artificial Intelligence'
+  url: https://doi.org/10.1148/ryai.210299
+  short_authors: Luyang Luo, Hao Chen, …, Xi Wang, …, Pheng-Ann Heng
+- id: J11
+  year: '2021'
+  topics: Supervision
+  title: Deep virtual adversarial self-training with consistency regularization for semi-supervised medical image classification
+  authors: Xi Wang, Hao Chen, Huiling Xiang, Huangjing Lin, Xi Lin, and Pheng-Ann Heng
+  journal: Medical Image Analysis
+  url: https://doi.org/10.1016/j.media.2021.102010
+- id: J12
+  year: '2021'
+  topics: Supervision Vision
+  title: Towards multi-center glaucoma OCT image screening with semi-supervised joint structure and function multi-task learning
+  authors: Xi Wang, Hao Chen, An-Ran Ran, Luyang Luo, Poemen P. Chan, Clement C. Tham, Robert T. Chang, Suria S. Mannil, Carol Y. Cheung, and Pheng-Ann Heng
+  journal: Medical Image Analysis
+  url: https://doi.org/10.1016/j.media.2020.101695
+- id: J46
+  year: '2021'
+  topics: Vision
+  title: 'A multitask deep-learning system to classify diabetic macular edema for different optical coherence tomography devices: a multicenter analysis'
+  authors: Fangyao Tang, Xi Wang, Carol Y. Cheung, Pheng-Ann Heng, et al.
+  journal: Diabetes Care
+  url: https://doi.org/10.2337/dc20-3064
+- id: J47
+  year: '2021'
+  topics: Cancer Pathology
+  title: Dual-path network with synergistic grouping loss and evidence driven risk stratification for whole slide cervical image analysis
+  authors: Huangjing Lin, Hao Chen, Xi Wang, Qiong Wang, and Pheng-Ann Heng
+  journal: Medical Image Analysis
+  url: https://doi.org/10.1016/j.media.2021.101955
+- id: J14
+  year: '2020'
+  topics: Supervision Vision
+  title: 'UD-MIL: uncertainty-driven deep multiple instance learning for OCT image classification'
+  authors: Xi Wang*, Fangyao Tang*, Hao Chen, Luyang Luo, Ziqi Tang, An-Ran Ran, Carol Y. Cheung, and Pheng-Ann Heng
+  journal: IEEE Journal of Biomedical and Health Informatics
+  url: https://doi.org/10.1109/JBHI.2020.2983730
+- id: J13
+  year: '2020'
+  topics: Supervision Cancer Pathology
+  title: Weakly supervised deep learning for whole slide lung cancer image analysis
+  authors: Xi Wang, Hao Chen, Caixia Gan, Huangjing Lin, Qi Dou, Efstratios Tsougenis, Qitao Huang, Muyan Cai, and Pheng-Ann Heng
+  journal: IEEE Transactions on Cybernetics
+  url: https://doi.org/10.1109/TCYB.2019.2935141
+  badge: Highly Cited Paper
+- id: J48
+  year: '2020'
+  topics: Supervision
+  title: Deep mining external imperfect data for chest X-ray disease screening
+  authors: Luyang Luo, Lequan Yu, Hao Chen, Quande Liu, Xi Wang, Jiaqi Xu, and Pheng-Ann Heng
+  journal: IEEE Transactions on Medical Imaging
+  url: https://doi.org/10.1109/TMI.2020.3000949
+- id: C2
+  year: '2019'
+  topics: Vision
+  title: Unifying structure analysis and surrogate-driven function regression for glaucoma OCT image screening
+  authors: Xi Wang, Hao Chen, Luyang Luo, An-Ran Ran, Poemen P. Chan, Clement C. Tham, Carol Y. Cheung, and Pheng-Ann Heng
+  journal: International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)
+  url: https://doi.org/10.1007/978-3-030-32239-7_5
+- id: J49
+  year: '2019'
+  topics: Vision
+  title: 'Detection of glaucomatous optic neuropathy with spectral-domain optical coherence tomography: a retrospective training and validation deep-learning analysis'
+  authors: An-Ran Ran, Carol Y Cheung, Xi Wang, Hao Chen, Pheng-Ann Heng, et al.
+  journal: The Lancet Digital Health
+  url: https://doi.org/10.1016/S2589-7500(19)30085-8
+  badge: Cover Article
+- id: J57
+  year: '2019'
+  topics: Networks
+  title: Framework of evolutionary algorithm for investigation of influential nodes in complex network
+  authors: Yang Liu, Xi Wang, and Jürgen Kurths
+  journal: IEEE Transactions on Evolutionary Computation
+  url: https://doi.org/10.1109/TEVC.2019.2901012
 - id: C16
-  kind: C
+  year: '2019'
   topics: Cancer
   title: Deep angular embedding and feature correlation attention for breast MRI cancer analysis
   authors: Luyang Luo, Hao Chen, Xi Wang, Qi Dou, Huangjing Lin, Juan Zhou, Gongjie Li, and Pheng-Ann Heng
   journal: International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)
-  year: '2019'
-  url: https://scholar.google.com/scholar?q=%22Deep%20angular%20embedding%20and%20feature%20correlation%20attention%20for%20breast%20MRI%20cancer%20analysis%22
-  code: ''
-  featured: ''
+  url: https://arxiv.org/abs/1906.02999
+  label: Preprint
+- id: C3
+  year: '2018'
+  topics: Supervision Cancer Pathology
+  title: Weakly supervised learning for whole slide lung cancer image classification
+  authors: Xi Wang, Hao Chen, Caixia Gan, Huangjing Lin, Qi Dou, Qitao Huang, Muyan Cai, and Pheng-Ann Heng
+  journal: International Conference on Medical Imaging with Deep Learning (MIDL)
+  url: https://openreview.net/forum?id=SJwod1hjz
+  badge: Oral Presentation
+- id: J58
+  year: '2018'
+  topics: Networks
+  title: Optimization of targeted node set in complex networks under percolation and selection
+  authors: Yang Liu, Xi Wang, and Jürgen Kurths
+  journal: Physical Review E
+  url: https://doi.org/10.1103/PhysRevE.98.012313
 - id: C17
-  kind: C
+  year: '2016'
   topics: Pathology
   title: Automated mitosis detection with deep regression networks
   authors: Hao Chen, Xi Wang, and Pheng-Ann Heng
   journal: IEEE International Symposium on Biomedical Imaging (ISBI)
-  year: '2016'
-  url: https://scholar.google.com/scholar?q=%22Automated%20mitosis%20detection%20with%20deep%20regression%20networks%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1109/ISBI.2016.7493482
 - id: C18
-  kind: C
+  year: '2016'
   topics: Cancer Pathology
   title: Mitosis detection in breast cancer histology images via deep cascaded networks
   authors: Hao Chen, Qi Dou, Xi Wang, Jing Qin, and Pheng-Ann Heng
   journal: Proceedings of the Thirtieth AAAI Conference on Artificial Intelligence (AAAI)
-  year: '2016'
-  url: https://scholar.google.com/scholar?q=%22Mitosis%20detection%20in%20breast%20cancer%20histology%20images%20via%20deep%20cascaded%20networks%22
-  code: ''
-  featured: ''
+  url: https://doi.org/10.1609/AAAI.V30I1.10140
 - id: C19
-  kind: C
+  year: '2016'
   topics: ''
   title: 3D fully convolutional networks for intervertebral disc localization and segmentation
   authors: Hao Chen, Qi Dou, Xi Wang, Jing Qin, Jack CY Cheng, and Pheng-Ann Heng
-  journal: International Conference on Medical Imaging and Virtual Reality (MIAR)
-  year: '2016'
-  url: https://scholar.google.com/scholar?q=%223D%20fully%20convolutional%20networks%20for%20intervertebral%20disc%20localization%20and%20segmentation%22
-  code: ''
-  featured: ''
+  journal: International Conference on Medical Imaging and Augmented Reality (MIAR)
+  url: https://doi.org/10.1007/978-3-319-43775-0_34
+  badge: Best Paper Award
