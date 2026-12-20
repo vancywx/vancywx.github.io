@@ -1,0 +1,85 @@
+{% include base_path %}
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></noscript>
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="{{ base_path }}/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
+<link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png" sizes="32x32"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
+<link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
+<link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
+<meta name="theme-color" content="var(--global-bg-color)"/>
+
+<!-- end custom head snippets -->
+<style>
+.author__avatar img {aspect-ratio:1; object-fit:cover; object-position:50% 24%}
+.page__content h2 {scroll-margin-top:6rem}
+.page__content strong a {text-decoration:none}
+.page__content strong a:hover {text-decoration:underline}
+
+.page__content summary{cursor:pointer;color:var(--global-link-color);font-size:.9em}
+.paper{padding:1em 0;border-bottom:1px solid var(--global-border-color);font-size:.92em;line-height:1.45}
+.byline,.pubnote,#topics{font-size:.89em}
+.byline{margin:.3em 0;line-height:1.5}
+#topic{max-width:100%;width:auto;color:inherit;background:var(--global-bg-color);padding:.25em}
+#topics label{display:inline}
+@media(max-width:600px){.page__content h2{scroll-margin-top:7rem}}
+#topics:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+#topics select,#topics button{font:inherit;border:1px solid var(--global-dark-border-color);padding:.45em .65em;border-radius:5px;cursor:pointer;margin:0;color:inherit;background:var(--global-bg-color)}
+#topics select{max-width:100%;min-width:0}
+.switches{display:flex;gap:4px}
+#topics button[aria-pressed=true]{background:#226778;color:white;border-color:#226778}
+#pubstats{font-size:.8em;margin:.8em 0 0}
+.pubgroup h3{margin-top:1.4em}.pubgroup h3 span{font-weight:400;font-size:.8em}
+.paper[hidden],.pubgroup[hidden]{display:none!important}
+.byline sup{line-height:0}
+@media(max-width:500px){#topics select{width:100%;font-size:.93em}}
+.interests{padding-left:0;list-style:none}
+.interests li{margin:0 0 .85em;line-height:1.5}
+.interests a{scroll-margin-block:8rem} .interests strong{display:block;margin-bottom:.08em}
+.interests a::after{content:" ↓";font-weight:400;font-size:.86em}
+.interests a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+:root{--profile-link:#17627c;--profile-paper:#174862;--profile-muted:#485862}
+html[data-theme=dark]{--profile-link:#9ae0ff;--profile-paper:#c3edff;--profile-muted:#e1e7ed}
+.page__content{font-size:17px;line-height:1.58}
+.page__content p,.page__content li{font-size:inherit}
+.page__content a,.page__content summary,.authors-toggle{color:var(--profile-link)}
+.page__content a{text-underline-offset:3px}
+.page__content h2{font-size:23px;margin-top:1.6em;scroll-margin-top:94px}
+.page__content h3{font-size:19px}
+.page__content .pubnote,#topics{font-size:15px}
+.paper{padding:15px 0;font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+.paper strong a{font-size:17px;line-height:1.38;color:var(--profile-paper)}
+.byline{font-size:15px;color:var(--profile-muted);margin:.3em 0 .16em}
+.byline b{color:var(--global-text-color)}
+.authors-toggle{background:none;border:0;padding:0 .2em;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#pubstats{font-size:14px;color:var(--profile-muted)}
+.pubgroup h3{margin:.9em 0 0}
+.page__footer{position:relative;bottom:auto}
+.sidebar .author__urls-wrapper button.btn{color:var(--profile-link)!important;border:1px solid currentColor!important;background:transparent!important;opacity:1!important;text-shadow:none}
+#theme-toggle button{min-width:32px;min-height:32px;overflow:visible}
+@media(max-width:760px){
+.page__content{font-size:16px}
+.page__content h2{font-size:21px;scroll-margin-top:86px}
+.page__content h3{font-size:18px}
+.paper strong a{font-size:16px}
+.byline,.paper,.page__content .pubnote{font-size:14px}
+#topics select,#topics button{font-size:16px;min-height:42px}
+#topics select{width:100%;text-overflow:ellipsis}
+#topics:not([hidden]){gap:8px}
+.author__avatar img{min-width:44px}
+}
+</style>

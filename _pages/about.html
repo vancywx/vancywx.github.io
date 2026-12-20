@@ -1,0 +1,129 @@
+---
+permalink: /
+title: About Me
+author_profile: true
+---
+<p>I am a Research Assistant Professor in the <a href="https://cse.hkust.edu.hk/">Department of Computer Science and Engineering</a> at the Hong Kong University of Science and Technology (HKUST), where I work closely with <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>. My research focuses on medical image analysis, particularly how AI can help clinicians diagnose cancer and track disease progression.</p>
+<p>Before joining HKUST, I was a postdoctoral fellow with <a href="https://med.stanford.edu/profiles/ruijiang-li">Prof. Ruijiang Li</a> at Stanford University and <a href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/">Prof. Pheng-Ann Heng</a> at The Chinese University of Hong Kong (CUHK). I received my PhD in Computer Science and Engineering from CUHK in 2020 under the supervision of <a href="https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/">Prof. Pheng-Ann Heng</a> and <a href="https://ttwong12.github.io/">Prof. Tien-Tsin Wong</a>.</p>
+<details><summary>Education and postdoctoral training</summary>
+<ul>
+<li>2023–2025 and 2020–2021 · Postdoctoral Fellow, CUHK</li>
+<li>2022–2023 · Postdoctoral Fellow, Stanford University</li>
+<li>2020 · PhD in Computer Science and Engineering, CUHK</li>
+<li>2016 · MSc in Computer Science and Technology, Sichuan University, supervised by <a href="https://www.machineilab.org/users/zhangyi/">Prof. Yi Zhang</a></li>
+<li>2013 · BEng in Software Engineering, Southwest University</li>
+</ul></details>
+<h2 id="research">Research Interests</h2>
+<ul class="interests">
+{% for area in site.data.interests %}
+<li><strong><a href="#publications" data-area="{{ area.key }}" aria-label="View publications on {{ area.name | escape }}">{{ area.name | escape }}</a></strong> {{ area.description | escape }}</li>
+{% endfor %}
+</ul>
+<h2 id="publications">Publications</h2>
+<p class="pubnote"><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> &nbsp;·&nbsp; <a href="https://researchportal.hkust.edu.hk/en/persons/xi-wang/">HKUST Research Portal</a><br><sup>*</sup> Co-first author &nbsp; · &nbsp; <sup>†</sup> Corresponding author</p>
+<div id="topics" hidden>
+<div class="switches" role="group" aria-label="Publication list"><button type="button" id="selected" aria-pressed="true">Selected</button><button type="button" id="all" aria-pressed="false">All papers</button></div>
+<select id="topic" aria-label="Filter by research topic"><option value="">All research topics</option>{% for area in site.data.interests %}<option value="{{ area.key }}">{{ area.name | escape }}</option>{% endfor %}</select>
+</div>
+<p id="pubstats" aria-live="polite"></p>
+{% assign kinds = "J,C" | split: "," %}
+{% for kind in kinds %}
+<div class="pubgroup" id="group-{{ kind }}">
+<h3>{% if kind == "J" %}Journal Articles{% else %}Conference Papers{% endif %} <span></span></h3>
+{% for paper in site.data.papers %}
+{% if paper.kind == kind %}
+<div class="paper" data-topic="{{ paper.topics }}" data-feature="{{ paper.featured }}" data-key="{{ paper.id }}"{% if paper.topic_only %} data-topic-only="yes"{% endif %} data-year="{{ paper.year }}">
+<strong><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></strong>
+<div class="byline">{{ paper.authors | escape | replace: 'Xi Wang', '<b>Xi Wang</b>' | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }}</div>
+<em>{{ paper.journal }}</em>, {{ paper.year }}{% if paper.code != blank %} · <a href="{{ paper.code }}">Code</a>{% endif %}
+</div>
+{% endif %}
+{% endfor %}
+</div>
+{% endfor %}
+<script>
+(function(){
+const el=id=>document.getElementById(id), topic=el('topic');
+let full=false;
+const groups=['J','C'].map(k=>el('group-'+k));
+const entries=groups.map(g=>Array.from(g.querySelectorAll('.paper')));
+function show(){
+  el('selected').setAttribute('aria-pressed',String(!full));
+  el('all').setAttribute('aria-pressed',String(full));
+  const counts=groups.map((group,i)=>{
+    let n=0;
+    const papers=entries[i].filter(p=>{
+      const tags=full?p.dataset.topic:p.dataset.feature;
+      return topic.value ? tags.split(' ').includes(topic.value) : full || (!!tags && !p.dataset.topicOnly);
+    });
+    if(full)papers.sort((a,b)=>parseInt(b.dataset.year)-parseInt(a.dataset.year));
+    entries[i].forEach(p=>p.hidden=true);
+    papers.forEach(p=>{p.hidden=false;group.appendChild(p);n++});
+    group.hidden=n===0;
+    group.querySelector('h3 span').textContent='('+n+')';
+    return n;
+  });
+  el('pubstats').textContent=(counts[0]+counts[1])+' papers';
+}
+el('selected').onclick=()=>{full=false;show()};
+el('all').onclick=()=>{full=true;show()};
+topic.onchange=show;
+document.querySelectorAll('a[data-area]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    topic.value=link.dataset.area;
+    show();
+  });
+});
+document.querySelectorAll('.byline').forEach(line=>{
+  const names=line.textContent.split(', ');
+  if(names.length<=9 || names[names.length-1].includes('et al'))return;
+  const xi=names.findIndex(name=>name.includes('Xi Wang'));
+  if(xi<0)return;
+  const original=line.innerHTML;
+  const summary=document.createElement('span');
+  const keep=[...new Set([0,1,xi,names.length-1])].sort((a,b)=>a-b);
+  let prev=-1;
+  keep.forEach(i=>{
+    if(prev>=0)summary.append(i>prev+1?', …, ':', ');
+    if(i===xi){
+      summary.append(line.querySelector('b').cloneNode(true));
+      if(line.querySelector('b + sup'))summary.append(line.querySelector('b + sup').cloneNode(true));
+    }else{
+      summary.append(names[i].replace(/^and /,'').replace(/[†*]$/,''));
+      if(/[†*]$/.test(names[i])){
+        const sup=document.createElement('sup');sup.textContent=names[i].slice(-1);summary.append(sup);
+      }
+    }
+    prev=i;
+  });
+  const toggle=document.createElement('button');
+  toggle.type='button';toggle.className='authors-toggle';
+  function render(expanded){
+    if(expanded)line.innerHTML=original;
+    else line.replaceChildren(summary);
+    toggle.textContent=expanded?'Show fewer':'All authors';
+    toggle.setAttribute('aria-expanded',String(expanded));
+    line.append(' ',toggle);
+  }
+  toggle.onclick=()=>{render(toggle.getAttribute('aria-expanded')!=='true');toggle.focus({preventScroll:true})};
+  render(false);
+});
+el('topics').hidden=false;
+show();
+})();
+</script>
+<h2 id="awards">Selected Awards</h2>
+<ul>
+<li>2024 · Third place, MICCAI LISA Challenge on low-field paediatric brain MRI segmentation (team award)</li>
+<li>2023 · Seed Grant Award, Medical Physics Division, Stanford University</li>
+<li>2020 · Second prize for Best Free Paper and Student Travel Award, inaugural APOIS meeting</li>
+<li>2018 · Student Travel Award, Medical Imaging with Deep Learning (MIDL)</li>
+<li>2016 · Best Paper Award, Medical Imaging and Augmented Reality (MIAR)</li>
+</ul>
+<h2 id="service">Academic Service</h2>
+<p>My editorial roles have included Associate Editor for <em>SN Computer Science</em>, Editorial Board Member for <em>Scientific Reports</em> and Guest Editor for a special issue of <em>Computerized Medical Imaging and Graphics</em> on trustworthy AI in medical imaging.</p>
+<p>I have reviewed for MICCAI and journals including <em>Medical Image Analysis</em>, <em>IEEE Transactions on Medical Imaging</em>, <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em> and <em>npj Digital Medicine</em>.</p>
+<details><summary>Teaching experience at CUHK</summary><p>Engineering Design (2016–2019) and Java Programming (2016). Teaching Assistant of Merit, 2018–2019.</p></details>
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:vancywangxi@ust.hk">vancywangxi@ust.hk</a><br>Department of Computer Science and Engineering, HKUST<br>Clear Water Bay, Kowloon, Hong Kong</p>

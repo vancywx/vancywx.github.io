@@ -1,0 +1,21 @@
+- key: Models
+  name: Foundation Models
+  description: I study how models trained on large collections of MRI scans, mammograms and pathology slides can adapt to new clinical tasks and hospitals.
+- key: Supervision
+  name: Semi- and Weakly Supervised Learning
+  description: I develop methods that learn from unlabelled scans and examination-level diagnoses when experts can annotate only a small fraction of images.
+- key: Cancer
+  name: Precision Oncology
+  description: I combine imaging, pathology and clinical data to identify cancer subtypes, estimate prognosis and predict response to immunotherapy.
+- key: Vision
+  name: Ophthalmology
+  description: I work with ophthalmologists to detect glaucoma and diabetic macular edema from retinal images and evaluate these systems across clinics and imaging devices.
+- key: Pathology
+  name: Computational Pathology
+  description: I study how cell morphology and tissue architecture in whole-slide images reveal tumour subtypes and genomic alterations.
+- key: Longitudinal
+  name: Longitudinal Learning
+  description: I use scans and clinical measurements collected at irregular intervals to forecast glaucoma progression and changes in cognitive function in Alzheimer’s disease.
+- key: Networks
+  name: Complex Networks & Social Computing
+  description: I study how information spreads through partially observed networks, how to trace its source and how to detect social bots from their interactions.
