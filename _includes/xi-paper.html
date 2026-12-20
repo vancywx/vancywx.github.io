@@ -3,7 +3,7 @@
 {% capture names %}{{ p.authors | escape | replace: 'Xi Wang','<b>Xi Wang</b>' | replace: '*','<sup>*</sup>' | replace: '†','<sup>†</sup>' }}{% endcapture %}
 <div class="by">{% if p.short_authors %}<span>{{ p.short_authors | escape | replace: 'Xi Wang','<b>Xi Wang</b>' | replace: '*','<sup>*</sup>' | replace: '†','<sup>†</sup>' }}</span><span hidden>{{ names }}</span> <button class="expand" aria-expanded="false">All authors</button>{% else %}{{ names }}{% endif %}</div>
 <div class="pub"><strong><em>{{ p.journal | escape }}</em></strong>, {{ p.year }}{% if p.accepted %} (Accepted){% endif %}.
-<span class="refs"><a href="{{ p.url | escape }}" target="_blank" rel="noopener noreferrer">[{{ p.label | default: 'Paper' }}]</a>
+<span class="refs">{% unless p.hide_reference %}<a href="{{ p.url | escape }}" target="_blank" rel="noopener noreferrer">[{{ p.label | default: 'Paper' }}]</a>{% endunless %}
 {% for resource in p.resources %}<a href="{{ resource[1] | escape }}" target="_blank" rel="noopener noreferrer">[{{ resource[0] }}]</a> {% endfor %}</span>
 {% if p.badge %}<small>{{ p.badge | escape }}</small>{% endif %}</div>
 </article>

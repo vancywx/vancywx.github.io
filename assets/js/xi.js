@@ -19,7 +19,12 @@ try { if(localStorage.getItem('xi-theme')==='dark') $('mode').click(); } catch {
 $('mode').addEventListener('click',()=>{
  try {localStorage.setItem('xi-theme',document.documentElement.classList.contains('dark')?'dark':'light')} catch {}
 });
-if ($('more')) $('more').onclick=()=>{let b=$('older').hidden;$('older').hidden=!b;$('more').textContent=b?'Show less ↑':'Earlier news ↓';$('more').setAttribute('aria-expanded',b)};
+if ($('more')) $('more').onclick = () => {
+  const expanded = $('more').getAttribute('aria-expanded') !== 'true';
+  all('#news-list [data-earlier]').forEach(row => row.hidden = !expanded);
+  $('more').textContent = expanded ? 'Show less ↑' : 'Earlier news ↓';
+  $('more').setAttribute('aria-expanded', String(expanded));
+};
 all('.expand').forEach(b=>b.onclick=()=>{let show=b.getAttribute('aria-expanded')==='false';b.parentNode.children[0].hidden=show;b.parentNode.children[1].hidden=!show;b.textContent=show?'Show fewer':'All authors';b.setAttribute('aria-expanded',show)});
 
 if ($('topic')) {

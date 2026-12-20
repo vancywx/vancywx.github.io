@@ -49,7 +49,7 @@
   url: https://fenggaolab.org/publication/article-journal/2026/20261202_nature_biomedical_engineering_yu_cai/
   short_authors: Yu Cai, Cheng Jin, …, Xi Wang, …, Kwang-Ting Cheng
   accepted: true
-  label: Announcement
+  hide_reference: true
 - id: J36
   year: '2026'
   topics: Models Pathology
