@@ -6,7 +6,7 @@
 <title>{{ page.title | escape }} | {% if page.section == 'home' %}HKUST{% else %}Xi Wang{% endif %}</title>
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <link rel="stylesheet" href="/assets/css/xi.css">
-<script defer src="/assets/js/xi.js"></script>
+<script defer src="/assets/js/xi.js?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body>
 <header><div class="bar">
